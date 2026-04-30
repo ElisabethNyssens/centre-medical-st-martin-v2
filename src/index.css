@@ -1,16 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --text: #201e33;
-  --bg: #fff;
-  --border: #f8f4ed;
+  --text: #343242;
+  --text-light: #56565d;
+  --bg: #FFFCF8;
+  --border: #f6f3ef;
   --primary: #3755e6;
-  --primary-mid: #6e91fa;
+  --primary-light: #6e91fa;
   --primary-border: #d1d9f7;
   --primary-bg: #ebeffe;
-  --accent: #fa8c0e;
+  --accent: #FB8F00;
   --accent-border: #ffdfc0;
-  --accent-bg: #fff4e5;
+  --accent-light: #fff4e5;
   --shadow: rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
 
   --sans: "Manrope", sans-serif;
@@ -34,7 +35,11 @@
 @theme {
   --color-primary: var(--primary);
   --color-accent: var(--accent);
-  --color-text: var(--text);
+  --color-dark: var(--text);
+  --color-gray: var(--text-light);
+  --color-light: var(--bg);
+  --color-muted: var(--border);
+  --font-heading: var(--heading);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -57,11 +62,6 @@
 }
 
 #root {
-  width: 1126px;
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
   min-height: 100svh;
   display: flex;
   flex-direction: column;
@@ -70,6 +70,9 @@
 
 body {
   margin: 0;
+  font-size: 18px;
+  color: var(--text-light);
+  background-color: var(--bg);
 }
 
 h1,
@@ -90,22 +93,4 @@ h2 {
   @media (max-width: 1024px) {
     font-size: 20px;
   }
-}
-p {
-  margin: 0;
-}
-
-code,
-.counter {
-  font-family: var(--mono);
-  display: inline-flex;
-  border-radius: 4px;
-  color: var(--text-h);
-}
-
-code {
-  font-size: 15px;
-  line-height: 135%;
-  padding: 4px 8px;
-  background: var(--code-bg);
 }
