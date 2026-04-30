@@ -5,11 +5,12 @@
   --bg: #fff;
   --border: #f8f4ed;
   --primary: #3755e6;
-  --primary-bg: #ebeffe;
+  --primary-mid: #6e91fa;
   --primary-border: #d1d9f7;
+  --primary-bg: #ebeffe;
   --accent: #fa8c0e;
-  --accent-bg: #fff4e5;
   --accent-border: #ffdfc0;
+  --accent-bg: #fff4e5;
   --shadow: rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
 
   --sans: "Manrope", sans-serif;
