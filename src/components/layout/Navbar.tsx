@@ -18,7 +18,10 @@ export default function Navbar() {
                     <NavLink
                       to={item.path}
                       className={({ isActive }) =>
-                        `text-sm font-medium transition ${isActive ? "text-primary" : "text-text hover:text-primary"
+                        `text-sm font-medium transition ${
+                          isActive
+                            ? "text-primary"
+                            : "text-text hover:text-primary"
                         }`
                       }
                     >

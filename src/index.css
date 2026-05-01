@@ -3,21 +3,22 @@
 :root {
   --text: #343242;
   --text-light: #56565d;
-  --bg: #FFFCF8;
-  --border: #f6f3ef;
+  --bg: #fffcf8;
+  --border: #f5f0eb;
   --primary: #3755e6;
   --primary-light: #6e91fa;
   --primary-border: #d1d9f7;
   --primary-bg: #ebeffe;
-  --accent: #FB8F00;
+  --accent: #fb8f00;
   --accent-border: #ffdfc0;
   --accent-light: #fff4e5;
-  --shadow: rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
 
   --sans: "Manrope", sans-serif;
   --heading: "Cormorant Garamond", serif;
 
-  font: 18px/145% var(--sans);
+  font: 17px/160% var(--sans);
   letter-spacing: 0.18px;
   color-scheme: light dark;
   color: var(--text);
@@ -53,7 +54,8 @@
     --accent-bg: rgba(192, 132, 252, 0.15);
     --accent-border: rgba(192, 132, 252, 0.5);
     --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow: rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+    --shadow:
+      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
   }
 
   #social .button-icon {
@@ -70,7 +72,6 @@
 
 body {
   margin: 0;
-  font-size: 18px;
   color: var(--text-light);
   background-color: var(--bg);
 }

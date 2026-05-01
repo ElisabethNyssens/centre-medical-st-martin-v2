@@ -13,16 +13,13 @@ export default function Logo({ variant = "default" }: LogoProps) {
         <img
           src={logo}
           alt="Logo Centre Médical Saint-Martin"
-          className={clsx(
-            "w-auto",
-            variant === "default" ? "h-12" : "h-10"
-          )}
+          className={clsx("w-auto", variant === "default" ? "h-12" : "h-10")}
         />
         <div className="flex flex-col items-start">
           <span
             className={clsx(
               "font-heading font-bold text-dark",
-              variant === "default" ? "text-xl" : "text-lg"
+              variant === "default" ? "text-xl" : "text-lg",
             )}
           >
             {variant === "default"
@@ -32,7 +29,7 @@ export default function Logo({ variant = "default" }: LogoProps) {
           <span
             className={clsx(
               "uppercase text-xs mb-1",
-              variant === "footer" && "tracking-wide"
+              variant === "footer" && "tracking-wide",
             )}
           >
             {variant === "default"
