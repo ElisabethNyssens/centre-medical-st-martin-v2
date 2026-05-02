@@ -7,10 +7,6 @@ type ContainerProps = {
 
 export default function Section({ children, className = "" }: ContainerProps) {
   return (
-    <Container
-      className={`py-4 lg:py-14 lg:min-h-[calc(100vh-76.5px)] ${className}`}
-    >
-      {children}
-    </Container>
+    <Container className={`py-4 lg:py-18 ${className}`}>{children}</Container>
   );
 }

@@ -5,15 +5,15 @@ import { Calendar, MapPin } from "lucide-react";
 
 export default function Hero() {
   return (
-    <Section className="flex flex-row gap-8">
+    <Section className="flex flex-row gap-8 lg:min-h-[calc(100vh-76.5px)]">
       <div className="md:w-1/2">
-        <h1 className="flex flex-col text-6xl items-start">
+        <h1 className="flex flex-col text-6xl leading-none items-start">
           <span>Bienvenue</span>
           <span className="italic text-primary">au Centre Médical</span>
           <span>Saint-Martin.</span>
         </h1>
         <p className="my-3 max-w-lg">
-          Un centre pluridisciplinaire au coeur historique de Marcinelle.
+          Un centre pluridisciplinaire au cœur historique de Marcinelle.
           Médecine générale, spécialisée, paramédicale et centre de prélèvement,
           sous un même toit.
         </p>
@@ -29,18 +29,18 @@ export default function Hero() {
           </Button>
         </div>
 
-        <div className="flex gap-10 justify-start">
+        <div className="flex gap-8 justify-start">
           <div>
-            <p className="text-primary text-xl font-bold">8</p>
-            <p className="text-xs">Médecins généralistes</p>
+            <p className="text-primary text-xl font-bold my-0">8</p>
+            <p className="text-xs my-0">Médecins généralistes</p>
           </div>
           <div>
-            <p className="text-primary text-xl font-bold">20+</p>
-            <p className="text-xs">Spécialistes & paramédicaux</p>
+            <p className="text-primary text-xl font-bold my-0">20+</p>
+            <p className="text-xs my-0">Spécialistes & paramédicaux</p>
           </div>
           <div>
-            <p className="text-primary text-xl font-bold">6j/7</p>
-            <p className="text-xs">Centre de prélèvement</p>
+            <p className="text-primary text-xl font-bold my-0">6j/7</p>
+            <p className="text-xs my-0">Centre de prélèvement</p>
           </div>
         </div>
       </div>

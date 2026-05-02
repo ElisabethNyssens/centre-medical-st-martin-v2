@@ -13,7 +13,7 @@ export default function Footer() {
           <div>
             <Logo variant="footer" />
             <p className="my-4 max-w-xs">
-              Centre pluridisciplinaire au coeur de Marcinelle. Médecine
+              Centre pluridisciplinaire au cœur de Marcinelle. Médecine
               générale, spécialisée, paramédicale et prélèvements.
             </p>
           </div>
@@ -42,7 +42,7 @@ export default function Footer() {
             <h4 className="mb-3 uppercase text-dark font-bold">Horaires</h4>
             <ul className="space-y-2">
               <li>Lun – Ven : 7h – 19h</li>
-              <li>Prélèv : 7h30 - 10h30</li>
+              <li>Prélèv. : 7h30 - 10h30</li>
               <li>Sam : sur RDV</li>
               <li>Dim : fermé</li>
             </ul>
@@ -70,7 +70,7 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div className="border-t border-gray-300 py-4 flex justify-between gap-6">
-          <p>
+          <p className="m-0">
             © {new Date().getFullYear()} Centre médical Saint-Martin. Tous
             droits réservés.
           </p>
