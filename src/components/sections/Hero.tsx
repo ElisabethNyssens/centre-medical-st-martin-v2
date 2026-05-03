@@ -1,7 +1,7 @@
-import image from "@/assets/photos/&ext-facade2.jpg";
 import Section from "@/components/layout/Section";
 import Button from "@/components/ui/Button";
 import { Calendar, MapPin } from "lucide-react";
+import image from "/photos/&ext-facade2.jpg";
 
 export default function Hero() {
   return (
@@ -23,7 +23,7 @@ export default function Hero() {
             <Calendar className="h-4 w-4" />
             <span>Prendre rendez-vous</span>
           </Button>
-          <Button variant="outline" link="/consultations">
+          <Button variant="outline" link="/contact">
             <MapPin className="h-4 w-4" />
             <span>Accéder au centre</span>
           </Button>

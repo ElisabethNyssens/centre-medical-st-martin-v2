@@ -33,7 +33,7 @@ export default function Navbar() {
               </ul>
             </nav>
 
-            <Button link="/contact" variant="accent">
+            <Button link="/consultations" variant="accent">
               Prendre rendez-vous
             </Button>
           </div>

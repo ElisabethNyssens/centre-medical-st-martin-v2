@@ -4,11 +4,23 @@ import About from "@/pages/About.tsx";
 import Consultations from "@/pages/Consultations.tsx";
 import Contact from "@/pages/Contact.tsx";
 import Home from "@/pages/Home.tsx";
-import { BrowserRouter, Route, Routes } from "react-router";
+import { useEffect } from "react";
+import { BrowserRouter, Route, Routes, useLocation } from "react-router";
+
+function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  return null;
+}
 
 export default function AppRouter() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<Home />} />

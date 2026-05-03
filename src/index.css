@@ -5,11 +5,11 @@
   --text-light: #56565d;
   --bg: #fffcf8;
   --border: #f5f0eb;
-  --primary: #3755e6;
-  --primary-light: #6e91fa;
-  --primary-border: #d1d9f7;
+  --primary: #272eea;
+  --primary-mid: #5c80ee;
+  --primary-light: #d1d9f7;
   --primary-bg: #ebeffe;
-  --accent: #fb8f00;
+  --accent: #fa8f03;
   --accent-border: #ffdfc0;
   --accent-bg: #fff4e5;
   --shadow:
@@ -33,6 +33,7 @@
 
 @theme {
   --color-primary: var(--primary);
+  --color-primary-mid: var(--primary-mid);
   --color-primary-light: var(--primary-bg);
   --color-accent: var(--accent);
   --color-accent-light: var(--accent-bg);
@@ -50,7 +51,7 @@
   }
   h1,
   h2 {
-    @apply font-heading text-dark text-4xl;
+    @apply font-heading text-dark;
   }
   h1 {
     @apply font-medium;

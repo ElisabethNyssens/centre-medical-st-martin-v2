@@ -11,7 +11,7 @@ export default function WhoWeAre() {
         <h2 className="">
           Une équipe pluridisciplinaire,{" "}
           <span className="text-primary italic block">
-            au plus proche du patient
+            au plus proche du patient.
           </span>
         </h2>
         <p>
