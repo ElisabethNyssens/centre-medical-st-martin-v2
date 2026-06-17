@@ -47,8 +47,8 @@ export default function () {
           <UtensilsCrossed className="text-primary bg-primary-light p-2 w-9 h-9 rounded-lg" />
           <h3 className="text-dark font-bold my-2">Diététique & cuisine</h3>
           <p className="text-md m-0">
-            Consultations de diététique et cuisine équipée à disposition — pour
-            des ateliers et cours.
+            Consultations de diététique et cuisine à disposition pour des
+            ateliers et cours.
           </p>
         </Card>
         <Card>
