@@ -2,7 +2,7 @@
 
 A full redesign of the official website for **Centre Médical Saint-Martin** (Marcinelle, Belgium), originally built in 2020 as a graduation project. This version modernizes both the design and the technical stack.
 
-🔗 **Live site:** coming soon  
+🔗 **Live site:** [Github pages](https://elisabethnyssens.github.io/centre-medical-st-martin-v2/)
 🔗 **Previous version (2020):** [centre-medical-st-martin](https://www.centremedicalsaintmartin.be/index.html) built with plain HTML/CSS/JS
 
 ## About the project
