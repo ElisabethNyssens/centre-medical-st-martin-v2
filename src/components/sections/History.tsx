@@ -1,3 +1,4 @@
+import mapImg from "@/assets/carte-ai.svg";
 import Section from "@/components/layout/Section";
 import Badge from "@/components/ui/Badge";
 import Card from "@/components/ui/Card";
@@ -75,7 +76,7 @@ export default function History() {
           </div>
         </div>
         <img
-          src="/src/assets/carte-ai.svg"
+          src={mapImg}
           alt="Carte du centre médical"
           className="max-w-1/2 mx-auto pl-8"
         />
