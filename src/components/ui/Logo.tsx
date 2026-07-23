@@ -13,7 +13,10 @@ export default function Logo({ variant = "default" }: LogoProps) {
         <img
           src={logo}
           alt="Logo Centre Médical Saint-Martin"
-          className={clsx("w-auto", variant === "default" ? "h-12" : "h-10")}
+          className={clsx(
+            "w-auto",
+            variant === "default" ? "h-10 md:h-12" : "h-10",
+          )}
         />
         <div className="flex flex-col items-start">
           <span
